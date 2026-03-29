@@ -1,0 +1,36 @@
+/* Custom Color Theme & Gradient [cite: 68, 69] */
+:root {
+    --primary-gradient: linear-gradient(45deg, #6a11cb 0%, #2575fc 100%);
+    --accent-color: #ff9800;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-section {
+    background: var(--primary-gradient);
+    color: white;
+    padding: 100px 0;
+}
+
+/* Hover Animations [cite: 33, 70] */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.footer {
+    background: #212529;
+    color: white;
+    padding: 40px 0;
+}
+
+/* Smooth Transitions [cite: 71] */
+.btn, .nav-link {
+    transition: all 0.3s ease-in-out;
+}
