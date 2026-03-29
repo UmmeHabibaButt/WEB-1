@@ -39,3 +39,4 @@ body {
 h2 {
     color: #2575fc;
 }
+.hero-gradient { background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%); }
